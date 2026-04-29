@@ -1,0 +1,32 @@
+.caja{
+    color: aquamarine;
+    font-family: Arial;
+    font-size: 60px;
+    font-weight: 600;
+    text-align: center;
+    background-color: bisque;
+}
+.div1{
+    display: flex;
+    padding: 20px; /*separacion con el contenerdor*/
+    margin-bottom: 10px;/*espacio inferior entre etiquetas*/
+    border-radius: 10px;
+    background-color: aqua;
+}
+.enlace{
+    text-decoration: none; /*Eliminar el subrayado de los enlaces*/
+}
+.boton{
+    background-color: yellowgreen;
+}
+.boton:hover{
+    background-color: aqua; /*cambiar de color un boton*/
+}
+.imagen{
+    width: 60px;
+    height: 60px;
+    
+}
+@media (max-width:600){
+/*para ser responsivo en diferentespantallas*/
+}

@@ -1,0 +1,40 @@
+.div1{
+    justify-content: center;
+    padding: 20px;
+    align-items: center;
+    display: flex;
+    background-color: aqua;
+    border-radius: 10px;
+    flex-direction: column;
+}
+.div1:hover{
+    background-color: blueviolet;
+    border-radius: 20px;
+}
+.enlace{
+    text-decoration: none;
+    color: black;
+}
+.star{
+    width: 20%;
+    justify-content: center;
+
+}
+footer{
+    background-color: blue;
+    text-align: center;
+    size: 10px;
+    color: aliceblue;
+}
+footer:hover{
+    background-color: rgb(71, 71, 252);
+}
+.body{
+    background-color: wheat;
+}
+header{
+    justify-content: center;
+    display:flex;
+    padding: 10px;
+    background-color: rgb(236, 229, 221);
+}

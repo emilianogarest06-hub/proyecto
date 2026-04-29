@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <h2>Iniciar sesion</h2>
+        <input type="text" placeholder="Tu nombre" id="nombre">
+        <input type="password" placeholder="contraseña" id="contraseña">
+        <button onclick="login()">Entrar</button>
+    <p id="mensaje">
+
+    </p>
+</body>
+</html>
+<script>
+    function login(){
+        let usuario =document.getElementById("nombre").value;
+        let contrasena = document.getElementById("contraseña").value
+        
+        let usuarioGuardado = "admin";
+        let contrasenaGuardado = "1234";
+
+        if(usuario === usuarioGuardado && contrasena === contrasenaGuardado){
+            document.getElementById("mensaje").textContent = "bienvenido "+usuario;
+            window.location.href="calculadora.html";
+
+        }else{
+            document.getElementById("mensaje").textContent = "usuario y/o contraseña incorrecto";
+
+        }
+
+        document.getElementById("nombre").value = "";
+        document.getElementById("contraseña").value = "";
+    }
+</script>
